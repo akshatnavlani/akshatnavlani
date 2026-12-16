@@ -20,6 +20,10 @@ I am a passionate self-learner and an web-dev enthusiast. I love exploring and b
 
 ## 🚀 Featured projects
 
+### [Real-Time Ad Bidding Engine](https://github.com/akshatnavlani/ad-biddingEngine)
+A small ad exchange in Go: a REST gateway fans each bid request out in parallel over gRPC to 4 bidder microservices, cuts off late bidders at an 80 ms deadline, and runs a second-price auction on the bids that arrived. Checked against brute-force references over 5,000 random auctions and 500 end-to-end rounds; load-tested with k6 at 1,000 and 2,000 req/s with p99 around 81 ms on a laptop.
+<br>**Stack:** Go, goroutines/channels, gRPC, Protocol Buffers, REST, Docker Compose, k6
+
 ### [Personalized News Emailer](https://github.com/akshatnavlani/Personalized_News_Emailer)
 Full-stack news platform: users pick categories and keywords and get a personalized email digest on their own schedule. RSS ingest from 12 categories with deduplication and a 15-minute cache, Handlebars email templates, a cron scheduler, Firebase Auth/Firestore with security rules, and hardened Express middleware (CSP nonces, XSS sanitization, rate limits). Tested with Jest, Vitest, Playwright (415 E2E runs across 5 browser profiles) and the Firebase emulators; 75% backend coverage.
 <br>**Stack:** React, Vite, Node.js, Express, Firebase, Handlebars, Playwright, Jest, Vitest, GitHub Actions, Docker, Vercel, Railway
