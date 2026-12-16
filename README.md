@@ -18,6 +18,22 @@ I am a passionate self-learner and an web-dev enthusiast. I love exploring and b
 
 <hr>
 
+## 🚀 Featured projects
+
+### [Personalized News Emailer](https://github.com/akshatnavlani/Personalized_News_Emailer)
+Full-stack news platform: users pick categories and keywords and get a personalized email digest on their own schedule. RSS ingest from 12 categories with deduplication and a 15-minute cache, Handlebars email templates, a cron scheduler, Firebase Auth/Firestore with security rules, and hardened Express middleware (CSP nonces, XSS sanitization, rate limits). Tested with Jest, Vitest, Playwright (415 E2E runs across 5 browser profiles) and the Firebase emulators; 75% backend coverage.
+<br>**Stack:** React, Vite, Node.js, Express, Firebase, Handlebars, Playwright, Jest, Vitest, GitHub Actions, Docker, Vercel, Railway
+
+### [mini-Redis](https://github.com/akshatnavlani/mini-Redis)
+An in-memory key-value server written from scratch in Rust that speaks RESP2 over async TCP, so real Redis clients can talk to it. Supports GET/SET/DEL/EXISTS/EXPIRE/TTL with lazy and active TTL expiry, LRU eviction and pipelining, backed by unit, TCP integration and multi-client stress tests and a single-core benchmark.
+<br>**Stack:** Rust, Tokio, async/await, RESP, TCP, RwLock
+
+### [Budget Watch](https://github.com/akshatnavlani/Expense-Tracker) · 1st place, IEEE Codefusion
+Multi-user expense tracker built in 24 hours: hashed-password accounts, multiple wallets, custom categories, transactions labelled by necessity, and Plotly charts of spending by category and by day.
+<br>**Stack:** Python, Streamlit, SQLite, pandas, Plotly
+
+<hr>
+
 ## 📩 Connect with me
 Don't hesitate to ping me🤝. If you are interested in discussing this further, I'm always open to a conversation!!✔ Shoot me an email <a href = "mailto:akshatnavlani1@gmail.com"><b>here</b><br><br>
 <a href = "https://linkedin.com/in/akshat-navlani"><img src = "https://skillicons.dev/icons?i=linkedin&theme=dark" height = 38></a>
