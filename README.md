@@ -10,8 +10,7 @@ I am a passionate self-learner and an web-dev enthusiast. I love exploring and b
 
 <a href="https://app.daily.dev/akshatnavlani"><img align="right" src="https://api.daily.dev/devcards/v2/KX2DqfSRBjsmfAACB0xpQ.png?r=cze" width="250" alt="Akshat Navlani's Dev Card"/></a>
 
-- 🔭 Working on my Portfolio Website
-- 🌱 I look for opportunities to use my skills to solve challenging real-world problems
+
 - 🪶 I try to offer my contribution which realises the power of community
 - 👯 I am open to collaboration with creators, developers and tech enthusiasts
 - 🚢 Keen on developing my skill set and putting it to use<be>
