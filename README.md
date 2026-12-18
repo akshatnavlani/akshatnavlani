@@ -3,7 +3,7 @@ Please consider starring the repo if you find this useful in any manner
 or use it. It helps me a lot.
 -->
 
-# Hi, I am <a href = "https://linkedin.com/in/akshat-navlani">Akshat</a>. Nice to see you here 👋
+# Hi, I am Akshat. Nice to see you here 👋
 
 I am a passionate self-learner and an web-dev enthusiast. I love exploring and building projects👨‍💻 using various technologies.<br>
 
